@@ -7,9 +7,11 @@
             "port": 5432,
             "askForPassword": true,
             "driver": "PostgreSQL",
-            "name": "Healthcare Capstone",
+            "name": "Healthcare Capstone Local",
             "database": "healthcare",
             "username": "postgres"
         }
-    ]
+    ],
+    "python-envs.defaultEnvManager": "ms-python.python:system",
+    "python.terminal.useEnvFile": true
 }
