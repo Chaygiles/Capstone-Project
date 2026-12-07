@@ -1,0 +1,8 @@
+department_name,appointments,no_shows,cancellations,no_show_rate,cancellation_rate
+Behavioral Health,1982,162,171,8.17,8.63
+Cardiology,1450,136,144,9.38,9.93
+Emergency Medicine,1985,173,175,8.72,8.82
+Endocrinology,1359,104,113,7.65,8.31
+General Surgery,529,39,45,7.37,8.51
+Primary Care,248,19,22,7.66,8.87
+Pulmonology,1647,129,146,7.83,8.86

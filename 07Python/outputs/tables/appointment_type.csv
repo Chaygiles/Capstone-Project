@@ -1,0 +1,6 @@
+appointment_type,appointments,no_shows,cancellations,no_show_rate,cancellation_rate
+Annual Physical,1511,130,124,8.6,8.21
+Follow-up,3823,314,359,8.21,9.39
+New Patient,1256,85,110,6.77,8.76
+Specialist Consult,1829,152,161,8.31,8.8
+Telehealth,781,81,62,10.37,7.94
