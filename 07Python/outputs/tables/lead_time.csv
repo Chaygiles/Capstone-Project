@@ -1,0 +1,6 @@
+lead_time_group,appointments,no_shows,cancellations,no_show_rate,cancellation_rate
+Same Day,538,23,41,4.28,7.62
+1-7 Days,2845,190,273,6.68,9.6
+8-14 Days,1859,148,162,7.96,8.71
+15-30 Days,2370,237,206,10.0,8.69
+31+ Days,1588,164,134,10.33,8.44
